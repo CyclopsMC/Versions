@@ -1,40 +1,21 @@
 {
   "homepage": "https://www.curseforge.com/minecraft/mc-mods/integrated-crafting",
   "promos": {
-    "26.1.2-recommended": "1.8.3",
-    "1.20.1-recommended": "1.4.11",
-    "1.21.1-recommended": "1.8.2",
+    "1.21.1-recommended": "1.8.3",
+    "26.1.2-recommended": "1.8.4",
+    "1.20.1-recommended": "1.4.12",
     "26.1.1-recommended": "1.4.5",
     "1.21-recommended": "1.1.8",
     "1.20.4-recommended": "1.1.7",
-    "26.1.2-latest": "1.8.3",
-    "1.20.1-latest": "1.4.11",
-    "1.21.1-latest": "1.8.2",
+    "1.21.1-latest": "1.8.3",
+    "26.1.2-latest": "1.8.4",
+    "1.20.1-latest": "1.4.12",
     "26.1.1-latest": "1.4.5",
     "1.21-latest": "1.1.8",
     "1.20.4-latest": "1.1.7"
   },
-  "26.1.2": {
-    "1.8.3": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/10275691",
-    "1.8.2": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/9733238",
-    "1.8.1": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/9383733",
-    "1.8.0": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/9219653",
-    "1.7.1": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/8918456",
-    "1.7.0": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/8860120",
-    "1.5.0": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/8726413",
-    "1.4.8": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/8587025",
-    "1.4.7": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/8010817",
-    "1.4.6": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/7987652",
-    "1.4.5": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/7973591"
-  },
-  "1.20.1": {
-    "1.4.11": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/9734385",
-    "1.4.10": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/9383621",
-    "1.4.9": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/9219568",
-    "1.4.8": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/8860056",
-    "1.4.7": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/8587008"
-  },
   "1.21.1": {
+    "1.8.3": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/10351873",
     "1.8.2": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/9733188",
     "1.8.1": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/9383656",
     "1.8.0": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/9219633",
@@ -68,6 +49,28 @@
     "1.1.11": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/5847740",
     "1.1.10": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/5650226",
     "1.1.9": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/5612235"
+  },
+  "26.1.2": {
+    "1.8.4": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/10351854",
+    "1.8.3": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/10275691",
+    "1.8.2": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/9733238",
+    "1.8.1": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/9383733",
+    "1.8.0": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/9219653",
+    "1.7.1": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/8918456",
+    "1.7.0": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/8860120",
+    "1.5.0": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/8726413",
+    "1.4.8": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/8587025",
+    "1.4.7": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/8010817",
+    "1.4.6": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/7987652",
+    "1.4.5": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/7973591"
+  },
+  "1.20.1": {
+    "1.4.12": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/10351806",
+    "1.4.11": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/9734385",
+    "1.4.10": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/9383621",
+    "1.4.9": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/9219568",
+    "1.4.8": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/8860056",
+    "1.4.7": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/8587008"
   },
   "26.1.1": {
     "1.4.5": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/7904550"
