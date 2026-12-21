@@ -1,34 +1,21 @@
 {
   "homepage": "https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels",
   "promos": {
+    "1.21.1-recommended": "1.13.3",
+    "1.20.1-recommended": "1.10.3",
     "26.1.2-recommended": "1.13.4",
-    "1.21.1-recommended": "1.13.2",
-    "1.20.1-recommended": "1.10.2",
     "26.1.1-recommended": "1.9.4",
     "1.21-recommended": "1.8.27",
     "1.20.4-recommended": "1.8.26",
+    "1.21.1-latest": "1.13.3",
+    "1.20.1-latest": "1.10.3",
     "26.1.2-latest": "1.13.4",
-    "1.21.1-latest": "1.13.2",
-    "1.20.1-latest": "1.10.2",
     "26.1.1-latest": "1.9.4",
     "1.21-latest": "1.8.27",
     "1.20.4-latest": "1.8.26"
   },
-  "26.1.2": {
-    "1.13.4": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/10351645",
-    "1.13.3": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/9494578",
-    "1.13.2": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/9203375",
-    "1.13.1": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/9115607",
-    "1.13.0": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/9046793",
-    "1.12.0": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/8860178",
-    "1.11.1": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/8830621",
-    "1.11.0": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/8813801",
-    "1.10.0": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/8725979",
-    "1.9.6": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/8126817",
-    "1.9.5": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/7982632",
-    "1.9.4": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/7962041"
-  },
   "1.21.1": {
+    "1.13.3": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/10472684",
     "1.13.2": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/10351644",
     "1.13.1": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/9494567",
     "1.13.0": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/9046753",
@@ -60,9 +47,24 @@
     "1.8.28": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/5612234"
   },
   "1.20.1": {
+    "1.10.3": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/10472565",
     "1.10.2": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/10351569",
     "1.10.1": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/8813742",
     "1.10.0": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/8725921"
+  },
+  "26.1.2": {
+    "1.13.4": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/10351645",
+    "1.13.3": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/9494578",
+    "1.13.2": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/9203375",
+    "1.13.1": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/9115607",
+    "1.13.0": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/9046793",
+    "1.12.0": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/8860178",
+    "1.11.1": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/8830621",
+    "1.11.0": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/8813801",
+    "1.10.0": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/8725979",
+    "1.9.6": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/8126817",
+    "1.9.5": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/7982632",
+    "1.9.4": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/7962041"
   },
   "26.1.1": {
     "1.9.4": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/7904558"

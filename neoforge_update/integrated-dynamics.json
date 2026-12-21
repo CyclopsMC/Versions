@@ -1,13 +1,13 @@
 {
   "homepage": "https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics",
   "promos": {
-    "1.21.1-recommended": "1.39.3",
+    "1.21.1-recommended": "1.40.1",
     "26.1.2-recommended": "1.37.3",
     "1.20.1-recommended": "1.31.5",
     "26.1.1-recommended": "1.32.11",
     "1.20.4-recommended": "1.21.8",
     "1.21-recommended": "1.23.1",
-    "1.21.1-latest": "1.39.3",
+    "1.21.1-latest": "1.40.1",
     "26.1.2-latest": "1.37.3",
     "1.20.1-latest": "1.31.5",
     "26.1.1-latest": "1.32.11",
@@ -15,6 +15,8 @@
     "1.21-latest": "1.23.1"
   },
   "1.21.1": {
+    "1.40.1": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics/files/10472236",
+    "1.40.0": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics/files/10471917",
     "1.39.3": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics/files/10352185",
     "1.39.2": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics/files/10275067",
     "1.39.1": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics/files/9626576",
