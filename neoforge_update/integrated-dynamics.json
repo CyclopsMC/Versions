@@ -1,20 +1,21 @@
 {
   "homepage": "https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics",
   "promos": {
-    "1.21.1-recommended": "1.40.1",
-    "26.1.2-recommended": "1.37.3",
-    "1.20.1-recommended": "1.31.5",
+    "1.21.1-recommended": "1.40.2",
+    "26.1.2-recommended": "1.38.0",
+    "1.20.1-recommended": "1.31.6",
     "26.1.1-recommended": "1.32.11",
     "1.20.4-recommended": "1.21.8",
     "1.21-recommended": "1.23.1",
-    "1.21.1-latest": "1.40.1",
-    "26.1.2-latest": "1.37.3",
-    "1.20.1-latest": "1.31.5",
+    "1.21.1-latest": "1.40.2",
+    "26.1.2-latest": "1.38.0",
+    "1.20.1-latest": "1.31.6",
     "26.1.1-latest": "1.32.11",
     "1.20.4-latest": "1.21.8",
     "1.21-latest": "1.23.1"
   },
   "1.21.1": {
+    "1.40.2": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics/files/10499080",
     "1.40.1": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics/files/10472236",
     "1.40.0": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics/files/10471917",
     "1.39.3": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics/files/10352185",
@@ -109,6 +110,7 @@
     "1.23.2": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics/files/5612228"
   },
   "26.1.2": {
+    "1.38.0": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics/files/10499049",
     "1.37.3": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics/files/10352003",
     "1.37.2": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics/files/10274866",
     "1.37.1": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics/files/9626633",
@@ -136,6 +138,7 @@
     "1.32.11": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics/files/7973587"
   },
   "1.20.1": {
+    "1.31.6": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics/files/10498985",
     "1.31.5": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics/files/9626465",
     "1.31.4": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics/files/9385153",
     "1.31.3": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics/files/8987563",
