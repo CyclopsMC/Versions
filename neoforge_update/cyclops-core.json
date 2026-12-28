@@ -1,20 +1,21 @@
 {
   "homepage": "https://www.curseforge.com/minecraft/mc-mods/cyclops-core",
   "promos": {
-    "1.21.1-recommended": "1.31.0",
-    "26.1.2-recommended": "1.32.0",
+    "1.21.1-recommended": "1.31.1",
+    "26.1.2-recommended": "1.32.1",
     "1.20.1-recommended": "1.22.5",
     "26.1.1-recommended": "1.29.5",
     "1.21-recommended": "1.19.10",
     "1.20.4-recommended": "1.19.3",
-    "1.21.1-latest": "1.31.0",
-    "26.1.2-latest": "1.32.0",
+    "1.21.1-latest": "1.31.1",
+    "26.1.2-latest": "1.32.1",
     "1.20.1-latest": "1.22.5",
     "26.1.1-latest": "1.29.5",
     "1.21-latest": "1.19.10",
     "1.20.4-latest": "1.19.3"
   },
   "1.21.1": {
+    "1.31.1": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/cyclops-core/files/10643032",
     "1.31.0": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/cyclops-core/files/10624564",
     "1.30.6": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/cyclops-core/files/10571540",
     "1.30.5": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/cyclops-core/files/10471955",
@@ -59,6 +60,7 @@
     "1.19.11": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/cyclops-core/files/5612213"
   },
   "26.1.2": {
+    "1.32.1": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/cyclops-core/files/10642927",
     "1.32.0": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/cyclops-core/files/10624556",
     "1.31.10": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/cyclops-core/files/10571404",
     "1.31.9": "Download and changelog available at https://www.curseforge.com/minecraft/mc-mods/cyclops-core/files/10498970",
